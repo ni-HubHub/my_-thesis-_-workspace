@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "C:\\Users\\ni1209\\AppData\\Local\\Microsoft\\WinGet\\Packages\\OpenJS.NodeJS.LTS_Microsoft.Winget.Source_8wekyb3d8bbwe\\node-v24.20.0-win-x64\\npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "D:\\新聞系碩班\\二年級上學期\\大數據\\GISHUB\\my_ thesis _ workspace"
+      ]
+    },
+    "literature-workflow": {
+      "command": "C:\\Users\\ni1209\\.venvs\\thesis_env\\python.exe",
+      "args": [
+        "-B",
+        "D:\\新聞系碩班\\二年級上學期\\大數據\\GISHUB\\my_ thesis _ workspace\\scripts\\literature_workflow_mcp.py"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

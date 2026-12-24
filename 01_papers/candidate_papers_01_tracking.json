@@ -1,0 +1,64 @@
+{
+  "sequence_id": "01",
+  "candidate_file": "candidate_papers_01.md",
+  "query": "China US trade war strategic narrative",
+  "last_updated": "2026-10-08 15:03:49",
+  "summary": {
+    "total_candidates": 10,
+    "total_included": 4,
+    "oa_downloaded": 1,
+    "subscription_provided": 2,
+    "subscription_pending": 1
+  },
+  "oa_downloaded_papers": [
+    {
+      "index": 8,
+      "title": "On world development indicators",
+      "first_author": "Лукашин",
+      "year": 2021,
+      "source": "Vestnik MIRBIS.",
+      "doi": "https://doi.org/10.25634/mirbis.2021.2.1",
+      "pdf_filename": "2021_Лукашин_On_world_development_indicators.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2021_Лукашин_On_world_development_indicators.pdf",
+      "file_size_kb": 4291.0,
+      "download_time": "2026-10-08 14:45:29"
+    }
+  ],
+  "subscription_provided_papers": [
+    {
+      "index": 7,
+      "title": "Principles for a sustainable circular economy",
+      "first_author": "Velenturf",
+      "year": 2021,
+      "source": "Sustainable Production and Consumption",
+      "doi": "https://doi.org/10.1016/j.spc.2021.02.018",
+      "pdf_filename": "2021_Velenturf_Principles_for_a_sustainable_circul.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2021_Velenturf_Principles_for_a_sustainable_circul.pdf",
+      "file_size_kb": 2915.4,
+      "provided_time": "2026-10-08 15:03:49"
+    },
+    {
+      "index": 10,
+      "title": "Review and analysis of current responses to COVID-19 in Indonesia: Period of January to March 2020",
+      "first_author": "Djalante",
+      "year": 2020,
+      "source": "Progress in Disaster Science",
+      "doi": "https://doi.org/10.1016/j.pdisas.2020.100091",
+      "pdf_filename": "2020_Djalante_Review_and_analysis_of_current_resp.pdf",
+      "pdf_path": "01_papers\\raw_pdf\\2020_Djalante_Review_and_analysis_of_current_resp.pdf",
+      "file_size_kb": 622.7,
+      "provided_time": "2026-10-08 15:03:49"
+    }
+  ],
+  "subscription_pending_papers": [
+    {
+      "index": 9,
+      "title": "The Brussels Effect",
+      "first_author": "Bradford",
+      "year": 2019,
+      "source": "未列明期刊/研討會",
+      "doi": "https://doi.org/10.1093/oso/9780190088583.001.0001",
+      "suggested_filename": "2019_Bradford_The_Brussels_Effect.pdf"
+    }
+  ]
+}

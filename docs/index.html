@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>餐廳滿意度調查｜線上問卷</title>
+  <style>
+    :root {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-soft: #faf8f4;
+      --ink: #1f2937;
+      --muted: #5b6472;
+      --border: #e5e0d5;
+      --primary: #1b4d3e;
+      --primary-hover: #143b2f;
+      --primary-soft: #eaf4f0;
+      --accent: #b45309;
+      --warn-bg: #fef3c7;
+      --warn-border: #f59e0b;
+      --warn-text: #92400e;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --shadow: 0 8px 28px rgba(27, 77, 62, 0.08);
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Preview Mode Banner */
+    .preview-banner {
+      display: none;
+      background: var(--warn-bg);
+      border-bottom: 2px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 10px 16px;
+      font-size: 0.9rem;
+      text-align: center;
+      font-weight: 500;
+    }
+    .preview-banner.visible {
+      display: block;
+    }
+    .preview-banner code {
+      background: rgba(146, 64, 14, 0.12);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+    }
+
+    /* Sticky Top Progress Bar */
+    .progress-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+    }
+    .progress-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .progress-title {
+      font-weight: 700;
+      color: var(--primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .progress-track {
+      height: 8px;
+      background: #e9e4da;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--primary), #2e7d63);
+      border-radius: 999px;
+      transition: width 0.28s ease;
+    }
+
+    /* Section Quick Nav */
+    .section-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      text-decoration: none;
+      color: var(--muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      transition: all 0.15s ease;
+    }
+    .nav-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 780px;
+      margin: 24px auto 64px;
+      padding: 0 16px;
+    }
+
+    .hero-card {
+      background: linear-gradient(135deg, #1b4d3e 0%, #245f4d 100%);
+      color: #ffffff;
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+    }
+    .hero-badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.16);
+      margin-bottom: 10px;
+    }
+    .hero-card h1 {
+      margin: 0 0 8px;
+      font-size: 1.65rem;
+      line-height: 1.3;
+    }
+    .hero-card p {
+      margin: 0;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.98rem;
+    }
+    .hero-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .hero-chip {
+      font-size: 0.8rem;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    }
+
+    .section-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+    }
+    .section-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    .section-header h2 {
+      margin: 0 0 4px;
+      font-size: 1.22rem;
+      color: var(--ink);
+    }
+    .section-desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Consent Radio Cards */
+    .consent-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+    }
+    .consent-box ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+    }
+    .consent-box li {
+      margin-bottom: 4px;
+    }
+
+    .radio-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    @media (min-width: 600px) {
+      .radio-grid.two-col {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .choice-card {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 13px 15px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .choice-card:hover {
+      border-color: var(--primary);
+      background: var(--surface-soft);
+    }
+    .choice-card input[type="radio"] {
+      margin-top: 4px;
+      accent-color: var(--primary);
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .choice-card:has(input:checked) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.1);
+    }
+    .choice-title {
+      display: block;
+      font-weight: 700;
+      font-size: 0.96rem;
+    }
+    .choice-sub {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Likert Legend & Question Items */
+    .likert-legend {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--primary-soft);
+      border: 1px solid #cce3da;
+      border-radius: 10px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+      color: var(--primary);
+      font-weight: 500;
+    }
+
+    .question-block {
+      padding: 16px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .question-block:last-child {
+      border-bottom: none;
+      padding-bottom: 4px;
+    }
+    .question-block.has-error {
+      background: var(--danger-soft);
+      border-radius: 10px;
+      padding: 14px;
+      margin-bottom: 8px;
+      border: 1px solid #fecaca;
+    }
+
+    .q-label {
+      display: block;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 12px;
+    }
+    .req-mark {
+      color: var(--danger);
+      margin-left: 4px;
+      font-weight: 700;
+    }
+    .opt-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: var(--muted);
+      background: #efece4;
+      padding: 1px 8px;
+      border-radius: 999px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    /* Likert Pills */
+    .likert-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .likert-ends {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding: 0 2px;
+    }
+    .likert-pills {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 8px;
+    }
+    .likert-pill {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 6px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+    .likert-pill:hover {
+      border-color: var(--primary);
+      background: var(--surface-soft);
+    }
+    .likert-pill input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+    }
+    .likert-pill .num {
+      font-size: 1.08rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    .likert-pill .txt {
+      font-size: 0.73rem;
+      color: var(--muted);
+      margin-top: 2px;
+      line-height: 1.2;
+    }
+    .likert-pill:has(input:checked) {
+      border-color: var(--primary);
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(27, 77, 62, 0.22);
+    }
+    .likert-pill:has(input:checked) .num,
+    .likert-pill:has(input:checked) .txt {
+      color: #ffffff;
+    }
+    .likert-pill:has(input:focus-visible) {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 18px 15px;
+      }
+      .likert-pills {
+        gap: 6px;
+      }
+      .likert-pill {
+        padding: 9px 3px;
+      }
+      .likert-pill .txt {
+        font-size: 0.68rem;
+      }
+    }
+
+    /* Textarea */
+    textarea {
+      width: 100%;
+      min-height: 120px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--surface);
+      resize: vertical;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.12);
+    }
+    .char-counter {
+      text-align: right;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    /* Error message */
+    .field-error {
+      display: none;
+      color: var(--danger);
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    .question-block.has-error .field-error,
+    .consent-error.visible {
+      display: block;
+    }
+
+    /* Action Bar */
+    .action-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: none;
+      border-radius: 10px;
+      padding: 12px 22px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(27, 77, 62, 0.25);
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 10px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .btn-ghost:hover {
+      background: var(--surface-soft);
+      color: var(--ink);
+    }
+
+    .draft-status {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .submit-alert {
+      display: none;
+      margin-top: 14px;
+      padding: 12px 15px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+    }
+    .submit-alert.error {
+      display: block;
+      background: var(--danger-soft);
+      border: 1px solid #fecaca;
+      color: var(--danger);
+    }
+
+    /* Hidden / Outcome Views */
+    .hidden {
+      display: none !important;
+    }
+
+    .result-card {
+      text-align: center;
+      padding: 34px 24px;
+    }
+    .result-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .result-icon.neutral {
+      background: #f3f4f6;
+      color: #4b5563;
+    }
+    .receipt-box {
+      text-align: left;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 18px auto;
+      max-width: 480px;
+      font-size: 0.88rem;
+    }
+    .receipt-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 4px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .receipt-row:last-child {
+      border-bottom: none;
+    }
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Preview Mode Banner -->
+  <div id="previewBanner" class="preview-banner" role="status">
+    目前處於<strong>本機預覽測試模式</strong>（尚未設定 <code>GAS_WEB_APP_URL</code>）。送出時將模擬寫入並提供作答備份檔下載，方便您測試所有互動流程。
+  </div>
+
+  <!-- Sticky Progress Bar -->
+  <header class="progress-header">
+    <div class="progress-inner">
+      <div class="progress-meta">
+        <span class="progress-title">餐廳滿意度調查</span>
+        <span id="progressText">必填進度：0 / 5（0%）</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <nav class="section-nav" aria-label="問卷區塊快速導覽">
+        <a class="nav-pill" href="#sec-consent">1. 填答同意</a>
+        <a class="nav-pill" href="#sec-likert" id="navLikert">2. 五等量表評估</a>
+        <a class="nav-pill" href="#sec-open" id="navOpen">3. 開放式意見</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero-card">
+      <span class="hero-badge">匿名練習問卷</span>
+      <h1>餐廳滿意度調查</h1>
+      <p>這是為了瞭解餐廳的服務是否讓人滿意的練習。您的寶貴意見將有助於了解用餐體驗與服務品質。</p>
+      <div class="hero-chips">
+        <span class="hero-chip">全程匿名填寫</span>
+        <span class="hero-chip">約需 1–2 分鐘</span>
+        <span class="hero-chip">自動暫存草稿</span>
+      </div>
+    </section>
+
+    <!-- Main Form -->
+    <form id="surveyForm" novalidate>
+      <!-- Section 0: Informed Consent -->
+      <section class="card" id="sec-consent">
+        <div class="section-header">
+          <span class="section-tag">填答前確認</span>
+          <h2>匿名參與與知情同意</h2>
+          <p class="section-desc">請先閱讀以下說明並選擇是否參與本次問卷練習。</p>
+        </div>
+
+        <div class="consent-box">
+          <strong>參與須知：</strong>
+          <ul>
+            <li>本問卷採<strong>完全匿名</strong>方式進行，不蒐集姓名、學號、Email 或任何可識別個人身分的資訊。</li>
+            <li>系統僅記錄您的問卷作答內容與整體填答耗時（秒），資料僅供練習與統計分析使用。</li>
+            <li>您可隨時中止填答；若選擇「不同意參與」，問卷將直接結束且不會傳送任何資料。</li>
+          </ul>
+        </div>
+
+        <div class="question-block" id="block-research_consent">
+          <span class="q-label">請問您是否了解上述說明並同意參與本次問卷調查？<span class="req-mark">*</span></span>
+          <div class="radio-grid two-col">
+            <label class="choice-card">
+              <input type="radio" name="research_consent" value="agree" data-required="true" />
+              <span>
+                <span class="choice-title">同意參與</span>
+                <span class="choice-sub">進入問卷填答（共 5 題）</span>
+              </span>
+            </label>
+            <label class="choice-card">
+              <input type="radio" name="research_consent" value="decline" data-required="true" />
+              <span>
+                <span class="choice-title">不同意參與</span>
+                <span class="choice-sub">結束本次訪問，不送出任何資料</span>
+              </span>
+            </label>
+          </div>
+          <div class="field-error" id="err-research_consent">請先選擇是否同意參與本次問卷調查。</div>
+        </div>
+      </section>
+
+      <!-- Decline Ending Screen -->
+      <section class="card result-card hidden" id="declineSection" aria-live="polite">
+        <div class="result-icon neutral">✓</div>
+        <h2>感謝您的回覆</h2>
+        <p style="color: var(--muted); max-width: 480px; margin: 8px auto 0;">
+          您已選擇不參與本次「餐廳滿意度調查」，本系統未記錄或傳送任何資料。祝您順心！
+        </p>
+        <div class="result-actions">
+          <button type="button" class="btn btn-ghost" id="btnReconsider">返回修改選擇</button>
+        </div>
+      </section>
+
+      <!-- Survey Questions Container (shown unless declined) -->
+      <div id="surveyBody">
+        <!-- Section 1: 5-Point Likert Scale -->
+        <section class="card" id="sec-likert">
+          <div class="section-header">
+            <span class="section-tag">第一部分</span>
+            <h2>李克特五等量表評估</h2>
+            <p class="section-desc">以下的問題使用李克特五等量表設計，1 是最低，5 是最高。請依您實際感受點選最符合的分數。</p>
+          </div>
+
+          <div class="likert-legend" aria-hidden="true">
+            <span>1 = 最低（非常不滿意／非常不符合）</span>
+            <span>3 = 普通</span>
+            <span>5 = 最高（非常滿意／非常符合）</span>
+          </div>
+
+          <!-- Q1: sat_ambiance -->
+          <div class="question-block" id="block-sat_ambiance">
+            <span class="q-label">1. 請問本廳環境氣氛讓您感受如何？<span class="req-mark">*</span></span>
+            <div class="likert-wrap">
+              <div class="likert-ends">
+                <span>1（最低）</span>
+                <span>5（最高）</span>
+              </div>
+              <div class="likert-pills" role="radiogroup" aria-label="1. 請問本廳環境氣氛讓您感受如何？">
+                <label class="likert-pill"><input type="radio" name="sat_ambiance" value="1" data-required="true" /><span class="num">1</span><span class="txt">非常不滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_ambiance" value="2" data-required="true" /><span class="num">2</span><span class="txt">不太滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_ambiance" value="3" data-required="true" /><span class="num">3</span><span class="txt">普通</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_ambiance" value="4" data-required="true" /><span class="num">4</span><span class="txt">滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_ambiance" value="5" data-required="true" /><span class="num">5</span><span class="txt">非常滿意</span></label>
+              </div>
+            </div>
+            <div class="field-error">請點選本題的 1～5 分評價。</div>
+          </div>
+
+          <!-- Q2: sat_service -->
+          <div class="question-block" id="block-sat_service">
+            <span class="q-label">2. 請問本餐廳服務人員態度讓您感受如何？<span class="req-mark">*</span></span>
+            <div class="likert-wrap">
+              <div class="likert-ends">
+                <span>1（最低）</span>
+                <span>5（最高）</span>
+              </div>
+              <div class="likert-pills" role="radiogroup" aria-label="2. 請問本餐廳服務人員態度讓您感受如何？">
+                <label class="likert-pill"><input type="radio" name="sat_service" value="1" data-required="true" /><span class="num">1</span><span class="txt">非常不滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_service" value="2" data-required="true" /><span class="num">2</span><span class="txt">不太滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_service" value="3" data-required="true" /><span class="num">3</span><span class="txt">普通</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_service" value="4" data-required="true" /><span class="num">4</span><span class="txt">滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_service" value="5" data-required="true" /><span class="num">5</span><span class="txt">非常滿意</span></label>
+              </div>
+            </div>
+            <div class="field-error">請點選本題的 1～5 分評價。</div>
+          </div>
+
+          <!-- Q3: sat_food -->
+          <div class="question-block" id="block-sat_food">
+            <span class="q-label">3. 請問本餐廳今日菜色是否符合您口味？<span class="req-mark">*</span></span>
+            <div class="likert-wrap">
+              <div class="likert-ends">
+                <span>1（最低）</span>
+                <span>5（最高）</span>
+              </div>
+              <div class="likert-pills" role="radiogroup" aria-label="3. 請問本餐廳今日菜色是否符合您口味？">
+                <label class="likert-pill"><input type="radio" name="sat_food" value="1" data-required="true" /><span class="num">1</span><span class="txt">非常不符合</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_food" value="2" data-required="true" /><span class="num">2</span><span class="txt">不太符合</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_food" value="3" data-required="true" /><span class="num">3</span><span class="txt">普通</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_food" value="4" data-required="true" /><span class="num">4</span><span class="txt">符合</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_food" value="5" data-required="true" /><span class="num">5</span><span class="txt">非常符合</span></label>
+              </div>
+            </div>
+            <div class="field-error">請點選本題的 1～5 分評價。</div>
+          </div>
+
+          <!-- Q4: sat_hygiene -->
+          <div class="question-block" id="block-sat_hygiene">
+            <span class="q-label">4. 請問本餐廳衛生狀況讓您感受如何？<span class="req-mark">*</span></span>
+            <div class="likert-wrap">
+              <div class="likert-ends">
+                <span>1（最低）</span>
+                <span>5（最高）</span>
+              </div>
+              <div class="likert-pills" role="radiogroup" aria-label="4. 請問本餐廳衛生狀況讓您感受如何？">
+                <label class="likert-pill"><input type="radio" name="sat_hygiene" value="1" data-required="true" /><span class="num">1</span><span class="txt">非常不滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_hygiene" value="2" data-required="true" /><span class="num">2</span><span class="txt">不太滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_hygiene" value="3" data-required="true" /><span class="num">3</span><span class="txt">普通</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_hygiene" value="4" data-required="true" /><span class="num">4</span><span class="txt">滿意</span></label>
+                <label class="likert-pill"><input type="radio" name="sat_hygiene" value="5" data-required="true" /><span class="num">5</span><span class="txt">非常滿意</span></label>
+              </div>
+            </div>
+            <div class="field-error">請點選本題的 1～5 分評價。</div>
+          </div>
+        </section>
+
+        <!-- Section 2: Open-ended Qualitative Question -->
+        <section class="card" id="sec-open">
+          <div class="section-header">
+            <span class="section-tag">第二部分</span>
+            <h2>開放式質性問題</h2>
+            <p class="section-desc">以下的問題提供受訪者自由回答。</p>
+          </div>
+
+          <div class="question-block" id="block-open_memorable_feature">
+            <label class="q-label" for="open_memorable_feature">
+              1. 你覺得這家餐廳有甚麼令人印象深刻的特色？
+              <span class="opt-badge">自由填寫／選填</span>
+            </label>
+            <textarea
+              id="open_memorable_feature"
+              name="open_memorable_feature"
+              maxlength="2000"
+              placeholder="歡迎分享您對環境、餐點、服務細節或其他印象深刻之處的想法……"
+            ></textarea>
+            <div class="char-counter"><span id="charCount">0</span> / 2000 字</div>
+          </div>
+        </section>
+
+        <!-- Submit Card -->
+        <section class="card" id="sec-submit">
+          <div class="action-bar">
+            <div>
+              <button type="button" class="btn btn-ghost" id="btnResetDraft">清除草稿重填</button>
+              <span class="draft-status" id="draftStatus"></span>
+            </div>
+            <button type="submit" class="btn btn-primary" id="btnSubmit">送出問卷</button>
+          </div>
+          <div id="submitAlert" class="submit-alert" role="alert"></div>
+        </section>
+      </div>
+    </form>
+
+    <!-- Success Screen -->
+    <section class="card result-card hidden" id="successSection" aria-live="polite">
+      <div class="result-icon">✓</div>
+      <h2 id="successHeading">問卷已成功送出，感謝您的參與！</h2>
+      <p id="successSub" style="color: var(--muted); max-width: 500px; margin: 8px auto 0;">
+        您的寶貴回饋已安全紀錄。
+      </p>
+
+      <div class="receipt-box" id="receiptBox"></div>
+
+      <div class="result-actions">
+        <button type="button" class="btn btn-ghost" id="btnDownloadJson">下載 JSON 備份</button>
+        <button type="button" class="btn btn-ghost" id="btnDownloadMd">下載 Markdown 摘要</button>
+        <button type="button" class="btn btn-primary" id="btnNewResponse">填寫下一份</button>
+      </div>
+    </section>
+
+    <footer>
+      餐廳滿意度調查（練習問卷）｜純靜態前端 × Google Apps Script 安全匿名收件
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // =========================================================================
+      // 核心設定：部署 Google Apps Script 後，請將 GAS_WEB_APP_URL 改為您的 /exec 網址
+      // =========================================================================
+      const CONFIG = {
+        GAS_WEB_APP_URL: https://script.google.com/macros/s/AKfycbzx-5Y_R4u3mL42Y06MbnEdSl7pGyJkMFa8OPWZOMq2Txp5YpkiVjoh6IT-szM6IDfF/exec,
+        REQUIRE_PASSCODE: false,
+        SURVEY_CODE: "RESTAURANT_SAT_2026"
+      };
+
+      const DRAFT_KEY = "survey_draft_" + CONFIG.SURVEY_CODE;
+      const START_TIME_KEY = "survey_start_" + CONFIG.SURVEY_CODE;
+      const REQUIRED_FIELDS = [
+        "research_consent",
+        "sat_ambiance",
+        "sat_service",
+        "sat_food",
+        "sat_hygiene"
+      ];
+
+      const isPreviewMode =
+        !CONFIG.GAS_WEB_APP_URL ||
+        CONFIG.GAS_WEB_APP_URL.includes("PASTE_YOUR_");
+
+      // DOM elements
+      const previewBanner = document.getElementById("previewBanner");
+      const form = document.getElementById("surveyForm");
+      const surveyBody = document.getElementById("surveyBody");
+      const declineSection = document.getElementById("declineSection");
+      const successSection = document.getElementById("successSection");
+      const progressText = document.getElementById("progressText");
+      const progressFill = document.getElementById("progressFill");
+      const navLikert = document.getElementById("navLikert");
+      const navOpen = document.getElementById("navOpen");
+      const openTextarea = document.getElementById("open_memorable_feature");
+      const charCount = document.getElementById("charCount");
+      const draftStatus = document.getElementById("draftStatus");
+      const submitAlert = document.getElementById("submitAlert");
+      const btnSubmit = document.getElementById("btnSubmit");
+      const btnResetDraft = document.getElementById("btnResetDraft");
+      const btnReconsider = document.getElementById("btnReconsider");
+      const btnDownloadJson = document.getElementById("btnDownloadJson");
+      const btnDownloadMd = document.getElementById("btnDownloadMd");
+      const btnNewResponse = document.getElementById("btnNewResponse");
+      const receiptBox = document.getElementById("receiptBox");
+      const successHeading = document.getElementById("successHeading");
+      const successSub = document.getElementById("successSub");
+
+      let lastPayload = null;
+      let isSubmitting = false;
+
+      if (isPreviewMode) {
+        previewBanner.classList.add("visible");
+      }
+
+      // Initialize start timestamp in session/localStorage so duration_seconds survives accidental refresh
+      function getOrInitStartTime() {
+        let saved = localStorage.getItem(START_TIME_KEY);
+        if (!saved || isNaN(Number(saved))) {
+          saved = String(Date.now());
+          localStorage.setItem(START_TIME_KEY, saved);
+        }
+        return Number(saved);
+      }
+      getOrInitStartTime();
+
+      function generateSubmissionId() {
+        const now = new Date();
+        const pad = (n) => String(n).padStart(2, "0");
+        const stamp =
+          now.getFullYear() +
+          pad(now.getMonth() + 1) +
+          pad(now.getDate()) +
+          "-" +
+          pad(now.getHours()) +
+          pad(now.getMinutes()) +
+          pad(now.getSeconds());
+        const rand = Math.random().toString(36).slice(2, 6).toUpperCase();
+        return "SUB-" + stamp + "-" + rand;
+      }
+
+      function getRadioValue(name) {
+        const checked = form.querySelector('input[name="' + name + '"]:checked');
+        return checked ? checked.value : "";
+      }
+
+      function collectFormValues() {
+        return {
+          research_consent: getRadioValue("research_consent"),
+          sat_ambiance: getRadioValue("sat_ambiance"),
+          sat_service: getRadioValue("sat_service"),
+          sat_food: getRadioValue("sat_food"),
+          sat_hygiene: getRadioValue("sat_hygiene"),
+          open_memorable_feature: openTextarea.value.trim()
+        };
+      }
+
+      function saveDraft() {
+        try {
+          const data = collectFormValues();
+          localStorage.setItem(DRAFT_KEY, JSON.stringify(data));
+          const now = new Date();
+          draftStatus.textContent =
+            "草稿已自動暫存 (" +
+            String(now.getHours()).padStart(2, "0") +
+            ":" +
+            String(now.getMinutes()).padStart(2, "0") +
+            ")";
+        } catch (_err) {
+          // Ignore storage quota errors
+        }
+      }
+
+      function restoreDraft() {
+        try {
+          const raw = localStorage.getItem(DRAFT_KEY);
+          if (!raw) return;
+          const data = JSON.parse(raw);
+          if (!data || typeof data !== "object") return;
+
+          ["research_consent", "sat_ambiance", "sat_service", "sat_food", "sat_hygiene"].forEach(
+            (name) => {
+              if (data[name]) {
+                const input = form.querySelector(
+                  'input[name="' + name + '"][value="' + CSS.escape(String(data[name])) + '"]'
+                );
+                if (input) input.checked = true;
+              }
+            }
+          );
+
+          if (typeof data.open_memorable_feature === "string") {
+            openTextarea.value = data.open_memorable_feature;
+          }
+          draftStatus.textContent = "已還原上次未送出的草稿";
+        } catch (_err) {
+          // Ignore corrupt draft
+        }
+      }
+
+      function updateCharCount() {
+        charCount.textContent = String(openTextarea.value.length);
+      }
+
+      function handleConsentBranch() {
+        const consent = getRadioValue("research_consent");
+        const declined = consent === "decline";
+
+        if (declined) {
+          surveyBody.classList.add("hidden");
+          declineSection.classList.remove("hidden");
+          navLikert.classList.add("hidden");
+          navOpen.classList.add("hidden");
+          // Clear hidden required errors if any
+          ["sat_ambiance", "sat_service", "sat_food", "sat_hygiene"].forEach((k) => {
+            const blk = document.getElementById("block-" + k);
+            if (blk) blk.classList.remove("has-error");
+          });
+        } else {
+          surveyBody.classList.remove("hidden");
+          declineSection.classList.add("hidden");
+          navLikert.classList.remove("hidden");
+          navOpen.classList.remove("hidden");
+        }
+      }
+
+      function updateProgress() {
+        const consent = getRadioValue("research_consent");
+        if (consent === "decline") {
+          progressText.textContent = "已選擇不參與（未收集資料）";
+          progressFill.style.width = "100%";
+          return;
+        }
+        let answered = 0;
+        REQUIRED_FIELDS.forEach((name) => {
+          if (getRadioValue(name)) answered += 1;
+        });
+        const total = REQUIRED_FIELDS.length;
+        const pct = Math.round((answered / total) * 100);
+        progressText.textContent = "必填進度：" + answered + " / " + total + "（" + pct + "%）";
+        progressFill.style.width = pct + "%";
+      }
+
+      function clearFieldError(name) {
+        const blk = document.getElementById("block-" + name);
+        if (blk) blk.classList.remove("has-error");
+      }
+
+      function validateForm() {
+        let firstErrorEl = null;
+        submitAlert.className = "submit-alert";
+        submitAlert.textContent = "";
+
+        const consent = getRadioValue("research_consent");
+        if (consent === "decline") {
+          return false;
+        }
+
+        REQUIRED_FIELDS.forEach((name) => {
+          const blk = document.getElementById("block-" + name);
+          const val = getRadioValue(name);
+          if (!val) {
+            if (blk) {
+              blk.classList.add("has-error");
+              if (!firstErrorEl) firstErrorEl = blk;
+            }
+          } else if (blk) {
+            blk.classList.remove("has-error");
+          }
+        });
+
+        if (firstErrorEl) {
+          submitAlert.className = "submit-alert error";
+          submitAlert.textContent = "尚有必填題目未作答，請檢查標示紅框的題項。";
+          firstErrorEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          return false;
+        }
+        return true;
+      }
+
+      function buildPayload() {
+        const startMs = getOrInitStartTime();
+        const durationSec = Math.max(1, Math.round((Date.now() - startMs) / 1000));
+        const values = collectFormValues();
+
+        return {
+          submission_id: generateSubmissionId(),
+          survey_code: CONFIG.SURVEY_CODE,
+          client_submitted_at: new Date().toISOString(),
+          duration_seconds: durationSec,
+          research_consent: values.research_consent,
+          sat_ambiance: Number(values.sat_ambiance),
+          sat_service: Number(values.sat_service),
+          sat_food: Number(values.sat_food),
+          sat_hygiene: Number(values.sat_hygiene),
+          open_memorable_feature: values.open_memorable_feature
+        };
+      }
+
+      function renderSuccess(payload, serverInfo) {
+        lastPayload = payload;
+        form.classList.add("hidden");
+        successSection.classList.remove("hidden");
+
+        if (isPreviewMode) {
+          successHeading.textContent = "預覽測試送出成功（尚未連線至試算表）";
+          successSub.textContent =
+            "目前為本機預覽模式，未實際寫入 Google 試算表。您可以下載下方備份檔檢視欄位結構與填答內容。";
+        } else {
+          successHeading.textContent = "問卷已成功送出，感謝您的參與！";
+          successSub.textContent =
+            "您的匿名作答已寫入研究試算表，感謝您撥冗填寫餐廳滿意度調查。";
+        }
+
+        const rows = [
+          ["收執編號", payload.submission_id],
+          ["問卷代碼", payload.survey_code],
+          ["填答耗時", payload.duration_seconds + " 秒"],
+          ["環境氣氛 (1-5)", String(payload.sat_ambiance)],
+          ["服務態度 (1-5)", String(payload.sat_service)],
+          ["菜色口味 (1-5)", String(payload.sat_food)],
+          ["衛生狀況 (1-5)", String(payload.sat_hygiene)],
+          ["印象深刻特色", payload.open_memorable_feature || "（未填寫）"]
+        ];
+        if (serverInfo && serverInfo.received_at) {
+          rows.splice(1, 0, ["伺服器收件時間", serverInfo.received_at]);
+        }
+
+        receiptBox.innerHTML = rows
+          .map(
+            (r) =>
+              '<div class="receipt-row"><span style="color:var(--muted);">' +
+              escapeHtml(r[0]) +
+              '</span><strong style="text-align:right; word-break:break-word;">' +
+              escapeHtml(r[1]) +
+              "</strong></div>"
+          )
+          .join("");
+
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function downloadFile(filename, content, mimeType) {
+        const blob = new Blob([content], { type: mimeType });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      // Event listeners
+      form.addEventListener("change", function (e) {
+        if (e.target && e.target.name) {
+          clearFieldError(e.target.name);
+        }
+        handleConsentBranch();
+        updateProgress();
+        saveDraft();
+      });
+
+      openTextarea.addEventListener("input", function () {
+        updateCharCount();
+        saveDraft();
+      });
+
+      btnReconsider.addEventListener("click", function () {
+        const agreeInput = form.querySelector('input[name="research_consent"][value="agree"]');
+        if (agreeInput) {
+          agreeInput.checked = true;
+          handleConsentBranch();
+          updateProgress();
+          saveDraft();
+          document.getElementById("sec-likert").scrollIntoView({ behavior: "smooth" });
+        }
+      });
+
+      btnResetDraft.addEventListener("click", function () {
+        if (!confirm("確定要清除目前填答內容並重新開始嗎？")) return;
+        form.reset();
+        localStorage.removeItem(DRAFT_KEY);
+        localStorage.setItem(START_TIME_KEY, String(Date.now()));
+        REQUIRED_FIELDS.forEach(clearFieldError);
+        submitAlert.className = "submit-alert";
+        submitAlert.textContent = "";
+        draftStatus.textContent = "已清除草稿";
+        updateCharCount();
+        handleConsentBranch();
+        updateProgress();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        if (isSubmitting) return;
+        if (!validateForm()) return;
+
+        const payload = buildPayload();
+
+        if (isPreviewMode) {
+          localStorage.removeItem(DRAFT_KEY);
+          localStorage.removeItem(START_TIME_KEY);
+          renderSuccess(payload, null);
+          return;
+        }
+
+        isSubmitting = true;
+        btnSubmit.disabled = true;
+        btnSubmit.textContent = "資料傳送中…";
+        submitAlert.className = "submit-alert";
+        submitAlert.textContent = "";
+
+        try {
+          // CORS-Safe POST: must use text/plain;charset=utf-8 to avoid Google Apps Script OPTIONS preflight
+          const response = await fetch(CONFIG.GAS_WEB_APP_URL, {
+            method: "POST",
+            mode: "cors",
+            redirect: "follow",
+            headers: {
+              "Content-Type": "text/plain;charset=utf-8"
+            },
+            body: JSON.stringify(payload)
+          });
+
+          if (!response.ok) {
+            throw new Error("伺服器回應異常 (HTTP " + response.status + ")");
+          }
+
+          const result = await response.json();
+          if (result.status !== "ok") {
+            throw new Error(result.message || "後端寫入失敗，請稍後再試。");
+          }
+
+          localStorage.removeItem(DRAFT_KEY);
+          localStorage.removeItem(START_TIME_KEY);
+          renderSuccess(payload, result);
+        } catch (err) {
+          submitAlert.className = "submit-alert error";
+          submitAlert.textContent =
+            "送出失敗：" + (err && err.message ? err.message : "請確認網路連線或稍後重試。");
+        } finally {
+          isSubmitting = false;
+          btnSubmit.disabled = false;
+          btnSubmit.textContent = "送出問卷";
+        }
+      });
+
+      btnDownloadJson.addEventListener("click", function () {
+        if (!lastPayload) return;
+        downloadFile(
+          lastPayload.submission_id + ".json",
+          JSON.stringify(lastPayload, null, 2),
+          "application/json;charset=utf-8"
+        );
+      });
+
+      btnDownloadMd.addEventListener("click", function () {
+        if (!lastPayload) return;
+        const md = [
+          "# 餐廳滿意度調查 — 作答摘要",
+          "",
+          "- 收執編號：`" + lastPayload.submission_id + "`",
+          "- 問卷代碼：`" + lastPayload.survey_code + "`",
+          "- 前端送出時間：`" + lastPayload.client_submitted_at + "`",
+          "- 填答耗時：" + lastPayload.duration_seconds + " 秒",
+          "- 知情同意：" + lastPayload.research_consent,
+          "",
+          "## 李克特五等量表（1=最低，5=最高）",
+          "1. 環境氣氛：" + lastPayload.sat_ambiance,
+          "2. 服務人員態度：" + lastPayload.sat_service,
+          "3. 今日菜色口味：" + lastPayload.sat_food,
+          "4. 衛生狀況：" + lastPayload.sat_hygiene,
+          "",
+          "## 開放式質性問題",
+          "- 令人印象深刻的特色：",
+          "  " + (lastPayload.open_memorable_feature || "（未填寫）")
+        ].join("\n");
+
+        downloadFile(
+          lastPayload.submission_id + ".md",
+          md,
+          "text/markdown;charset=utf-8"
+        );
+      });
+
+      btnNewResponse.addEventListener("click", function () {
+        form.reset();
+        localStorage.removeItem(DRAFT_KEY);
+        localStorage.setItem(START_TIME_KEY, String(Date.now()));
+        successSection.classList.add("hidden");
+        form.classList.remove("hidden");
+        draftStatus.textContent = "";
+        updateCharCount();
+        handleConsentBranch();
+        updateProgress();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Boot sequence
+      restoreDraft();
+      updateCharCount();
+      handleConsentBranch();
+      updateProgress();
+    })();
+  </script>
+</body>
+</html>

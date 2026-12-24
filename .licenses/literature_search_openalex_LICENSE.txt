@@ -1,0 +1,3 @@
+OpenAlex Literature Search Skill License Notification
+Timestamp: 2026-10-01T15:46:00+08:00
+Notification: Please check terms at https://developers.openalex.org/ and check paper licenses.

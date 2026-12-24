@@ -1,0 +1,1486 @@
+{
+  "metadata": {
+    "total_papers": 50,
+    "total_raw_chunks": 8014,
+    "valid_modeled_chunks": 6694,
+    "topic_count": 6,
+    "total_network_edges": 19606,
+    "cross_paper_edges": 15665,
+    "pipeline": {
+      "dim_reduction": "TruncatedSVD-Manifold (12-dim)",
+      "clustering": "HDBSCAN + Embedding Outlier Reduction",
+      "initial_outliers_merged": 3643,
+      "c_tfidf_avg_words_A": 39223.7
+    },
+    "generated_at": "2026-11-19 15:13:09"
+  },
+  "topics": [
+    {
+      "topic_id": 0,
+      "name": "Topic 0: narratives / analysis / chinese",
+      "short_label": "narratives / analysis / chinese",
+      "chunk_count": 4611,
+      "keywords": [
+        {
+          "term": "narratives",
+          "c_tfidf": 0.0275
+        },
+        {
+          "term": "analysis",
+          "c_tfidf": 0.0268
+        },
+        {
+          "term": "chinese",
+          "c_tfidf": 0.0253
+        },
+        {
+          "term": "international",
+          "c_tfidf": 0.0249
+        },
+        {
+          "term": "trade",
+          "c_tfidf": 0.0237
+        },
+        {
+          "term": "discourse",
+          "c_tfidf": 0.0235
+        },
+        {
+          "term": "sup",
+          "c_tfidf": 0.0232
+        },
+        {
+          "term": "media",
+          "c_tfidf": 0.0227
+        },
+        {
+          "term": "strategic",
+          "c_tfidf": 0.0208
+        },
+        {
+          "term": "power",
+          "c_tfidf": 0.0205
+        }
+      ],
+      "paper_coverage": 50,
+      "share_pct": 68.9,
+      "representative_chunks": [
+        {
+          "chunk_id": "Narratives of Competition, Competition of Narratives United_chunk_27",
+          "paper": "Narratives of Competition, Competition of Narratives United.md",
+          "section": "**Shifting Narratives of the United States–China Competition**",
+          "excerpt": "The characterization of the United States–China relationship has noticeably changed since the beginning of the twenty-first century. Other scholars have already established that there has been a discursive shift from the idea of “engagement” (USCC 2004, iii), ..."
+        },
+        {
+          "chunk_id": "2025_Retzmann_Narratives_of_Competition,_Competit_chunk_27",
+          "paper": "2025_Retzmann_Narratives_of_Competition,_Competit.md",
+          "section": "**Shifting Narratives of the United States–China Competition**",
+          "excerpt": "The characterization of the United States–China relationship has noticeably changed since the beginning of the twenty-first century. Other scholars have already established that there has been a discursive shift from the idea of “engagement” (USCC 2004, iii), ..."
+        },
+        {
+          "chunk_id": "2023_Krivokhizh_Strategic_Narratives_in_China’s_Bid_chunk_45",
+          "paper": "2023_Krivokhizh_Strategic_Narratives_in_China’s_Bid.md",
+          "section": "**Conclusion**",
+          "excerpt": "demonstrates that some countries tend to willingly adopt certain Chinese strategic narratives while others contest them. At the same time, some Chinese ideas are more popular than others. However, it is worth mentioning that audiences’ reactions to Chinese nar..."
+        }
+      ]
+    },
+    {
+      "topic_id": 1,
+      "name": "Topic 1: provided / information / duty",
+      "short_label": "provided / information / duty",
+      "chunk_count": 875,
+      "keywords": [
+        {
+          "term": "provided",
+          "c_tfidf": 0.0485
+        },
+        {
+          "term": "information",
+          "c_tfidf": 0.0463
+        },
+        {
+          "term": "duty",
+          "c_tfidf": 0.042
+        },
+        {
+          "term": "comments",
+          "c_tfidf": 0.0368
+        },
+        {
+          "term": "applicable",
+          "c_tfidf": 0.0325
+        },
+        {
+          "term": "act",
+          "c_tfidf": 0.0324
+        },
+        {
+          "term": "subheading",
+          "c_tfidf": 0.0309
+        },
+        {
+          "term": "rule",
+          "c_tfidf": 0.0293
+        },
+        {
+          "term": "notice",
+          "c_tfidf": 0.0282
+        },
+        {
+          "term": "federal",
+          "c_tfidf": 0.0273
+        }
+      ],
+      "paper_coverage": 9,
+      "share_pct": 13.1,
+      "representative_chunks": [
+        {
+          "chunk_id": "FR-2025-04-07_chunk_367",
+          "paper": "FR-2025-04-07.md",
+          "section": "**Proposed AD Requirements in This NPRM**",
+          "excerpt": "This proposed AD would require accomplishing the actions specified in the material already described, except for any differences identified as exceptions in the regulatory text of this proposed AD. For information on the procedures and compliance times, see th..."
+        },
+        {
+          "chunk_id": "FR-2025-04-07_chunk_842",
+          "paper": "FR-2025-04-07.md",
+          "section": "**Background**",
+          "excerpt": "On November 14, 2024, Commerce published the _Preliminary Determination_ in the **Federal Register** and invited interested parties to comment.<sup>1</sup> For a complete description of the events that occurred since the _Preliminary Determination, see_ the Is..."
+        },
+        {
+          "chunk_id": "FR-2025-04-07_chunk_318",
+          "paper": "FR-2025-04-07.md",
+          "section": "**Airworthiness Directives; Dassault Aviation Airplanes**",
+          "excerpt": "(EASA) AD, which is proposed for incorporation by reference (IBR). The FAA is proposing this AD to address the unsafe condition on these products. **DATES:** The FAA must receive comments on this proposed AD by May 22, 2025. **ADDRESSES:** You may send comment..."
+        }
+      ]
+    },
+    {
+      "topic_id": 2,
+      "name": "Topic 2: nesoi / aromatic / derivatives",
+      "short_label": "nesoi / aromatic / derivatives",
+      "chunk_count": 476,
+      "keywords": [
+        {
+          "term": "nesoi",
+          "c_tfidf": 0.0823
+        },
+        {
+          "term": "aromatic",
+          "c_tfidf": 0.0674
+        },
+        {
+          "term": "derivatives",
+          "c_tfidf": 0.0476
+        },
+        {
+          "term": "salts",
+          "c_tfidf": 0.0435
+        },
+        {
+          "term": "containing",
+          "c_tfidf": 0.0403
+        },
+        {
+          "term": "copper",
+          "c_tfidf": 0.0391
+        },
+        {
+          "term": "compounds",
+          "c_tfidf": 0.0353
+        },
+        {
+          "term": "picture text",
+          "c_tfidf": 0.0339
+        },
+        {
+          "term": "picture",
+          "c_tfidf": 0.0331
+        },
+        {
+          "term": "development",
+          "c_tfidf": 0.033
+        }
+      ],
+      "paper_coverage": 43,
+      "share_pct": 7.1,
+      "representative_chunks": [
+        {
+          "chunk_id": "2021_Лукашин_On_world_development_indicators_chunk_203",
+          "paper": "2021_Лукашин_On_world_development_indicators.md",
+          "section": "_Information about the authors_ :",
+          "excerpt": "**Ukolov Vladimir F.** – Doctor of Economics, Professor, RUDN University. RSCI AuthorID: 641366; **Ragulina Yulia V.** – Doctor of Economics, Professor, RUDN University. RSCI AuthorID: 545476; **Shabunevich Oleg V.** – postgraduate student of the Department of..."
+        },
+        {
+          "chunk_id": "2021_Лукашин_On_world_development_indicators_chunk_221",
+          "paper": "2021_Лукашин_On_world_development_indicators.md",
+          "section": "**References**",
+          "excerpt": "2. Drozdov B. V. O sovershenstvovanii upravleniya nauchno-tekhnologicheskim razvitiyem Rossii [On improving the management of scientific and technological development of Russia]. B. V. Drozdov, E. V. Sitnikov. _Rossiya: tendentsii i perspektivy razvitiya_ [Rus..."
+        },
+        {
+          "chunk_id": "2021_Лукашин_On_world_development_indicators_chunk_289",
+          "paper": "2021_Лукашин_On_world_development_indicators.md",
+          "section": "**References**",
+          "excerpt": "4. Dedkova E. G. Byudzhetno-nalogovaya strategii Rossii: ot real'nosti k perspektivam [Fiscal and tax strategies of Russia: from reality to prospects]. E. G. Dedkova, I. A. Korostelkina, A. A. Badasyan. _Vestnik Prikamskogo sotsial'nogo instituta_ [Bulletin of..."
+        }
+      ]
+    },
+    {
+      "topic_id": 3,
+      "name": "Topic 3: area / epa / emissions",
+      "short_label": "area / epa / emissions",
+      "chunk_count": 346,
+      "keywords": [
+        {
+          "term": "area",
+          "c_tfidf": 0.107
+        },
+        {
+          "term": "epa",
+          "c_tfidf": 0.0996
+        },
+        {
+          "term": "emissions",
+          "c_tfidf": 0.061
+        },
+        {
+          "term": "requirements",
+          "c_tfidf": 0.0581
+        },
+        {
+          "term": "plan",
+          "c_tfidf": 0.0577
+        },
+        {
+          "term": "attainment",
+          "c_tfidf": 0.0573
+        },
+        {
+          "term": "annual",
+          "c_tfidf": 0.056
+        },
+        {
+          "term": "sup",
+          "c_tfidf": 0.0546
+        },
+        {
+          "term": "maintenance",
+          "c_tfidf": 0.0488
+        },
+        {
+          "term": "county",
+          "c_tfidf": 0.0455
+        }
+      ],
+      "paper_coverage": 4,
+      "share_pct": 5.2,
+      "representative_chunks": [
+        {
+          "chunk_id": "FR-2025-04-07_chunk_569",
+          "paper": "FR-2025-04-07.md",
+          "section": "d. Subpart 4 Requirements",
+          "excerpt": "its attainment plan and adopt RACM that target only those precursors that are necessary to control for purposes of timely attainment.<sup>27</sup> For the LibertyClairton Area, a precursor exemption analysis under section 189(e) and the EPA’s implementing regu..."
+        },
+        {
+          "chunk_id": "FR-2025-04-07_chunk_573",
+          "paper": "FR-2025-04-07.md",
+          "section": "d. Subpart 4 Requirements",
+          "excerpt": "For redesignating a nonattainment area to attainment, section 107(d)(3)(E)(iii) requires the EPA to determine that the air quality improvement in the area is due to permanent and enforceable reductions in emissions resulting from implementation of the SIP and ..."
+        },
+        {
+          "chunk_id": "FR-2025-04-07_chunk_522",
+          "paper": "FR-2025-04-07.md",
+          "section": "_B. Liberty-Clairton Area_",
+          "excerpt": "The EPA’s 1997 annual and 2006 24hour PM2.5 nonattainment designations for the Liberty-Clairton Area triggered an obligation for Pennsylvania to develop a nonattainment SIP revision addressing certain CAA requirements under title I, part D, subpart 1 (hereinaf..."
+        }
+      ]
+    },
+    {
+      "topic_id": 4,
+      "name": "Topic 4: circular / economy / sustainable",
+      "short_label": "circular / economy / sustainable",
+      "chunk_count": 198,
+      "keywords": [
+        {
+          "term": "circular",
+          "c_tfidf": 0.1605
+        },
+        {
+          "term": "economy",
+          "c_tfidf": 0.1512
+        },
+        {
+          "term": "sustainable",
+          "c_tfidf": 0.1085
+        },
+        {
+          "term": "development",
+          "c_tfidf": 0.0661
+        },
+        {
+          "term": "sustainability",
+          "c_tfidf": 0.0573
+        },
+        {
+          "term": "economic",
+          "c_tfidf": 0.0557
+        },
+        {
+          "term": "resource",
+          "c_tfidf": 0.0533
+        },
+        {
+          "term": "environmental",
+          "c_tfidf": 0.0468
+        },
+        {
+          "term": "growth",
+          "c_tfidf": 0.0421
+        },
+        {
+          "term": "social",
+          "c_tfidf": 0.0383
+        }
+      ],
+      "paper_coverage": 6,
+      "share_pct": 3.0,
+      "representative_chunks": [
+        {
+          "chunk_id": "2021_Velenturf_Principles_for_a_sustainable_circul_chunk_69",
+          "paper": "2021_Velenturf_Principles_for_a_sustainable_circul.md",
+          "section": "_4.1. Comparing sustainable development and circular economy_",
+          "excerpt": "Meanwhile, critiques on the weak conceptual grounding of circular economy are rife (e.g. Buchmann-Duck and Beazley, 2020; Cullen, 2018; Giampietro and Funtowicz, 2020; Hobson and Lynch, 2016; Skene, 2018; Velenturf et al., 2019a). As Korhonen et al. (2018a) pu..."
+        },
+        {
+          "chunk_id": "2021_Velenturf_Principles_for_a_sustainable_circul_chunk_4",
+          "paper": "2021_Velenturf_Principles_for_a_sustainable_circul.md",
+          "section": "**1. A preamble to the need to reconcile circular economy and sustainable development**",
+          "excerpt": "depletion of natural resources (and associated carbon emissions) continues to accelerate while paradoxically mountains of waste (and associated pollution) are still piling up (Velenturf and Purnell, 2017), and it is hence logical that a circular economy should..."
+        },
+        {
+          "chunk_id": "2021_Velenturf_Principles_for_a_sustainable_circul_chunk_43",
+          "paper": "2021_Velenturf_Principles_for_a_sustainable_circul.md",
+          "section": "_3.1.5. Sustainable resource use, moving away from linear economy and instead realising a \"resource circulating society\"_",
+          "excerpt": "Building on the changes in lifestyles and provisioning infrastructure introduced in the preceding point, these extend to the consumption of non-replaceable goods and services (Geissdoerfer et al., 2017). Concerns about resource depletion were already raised in..."
+        }
+      ]
+    },
+    {
+      "topic_id": 5,
+      "name": "Topic 5: february / security / statement",
+      "short_label": "february / security / statement",
+      "chunk_count": 188,
+      "keywords": [
+        {
+          "term": "february",
+          "c_tfidf": 0.0918
+        },
+        {
+          "term": "security",
+          "c_tfidf": 0.0889
+        },
+        {
+          "term": "statement",
+          "c_tfidf": 0.0835
+        },
+        {
+          "term": "international",
+          "c_tfidf": 0.0802
+        },
+        {
+          "term": "session",
+          "c_tfidf": 0.0726
+        },
+        {
+          "term": "working group",
+          "c_tfidf": 0.0692
+        },
+        {
+          "term": "context international",
+          "c_tfidf": 0.0686
+        },
+        {
+          "term": "federation",
+          "c_tfidf": 0.0666
+        },
+        {
+          "term": "russian federation",
+          "c_tfidf": 0.0658
+        },
+        {
+          "term": "telecommunications",
+          "c_tfidf": 0.0655
+        }
+      ],
+      "paper_coverage": 14,
+      "share_pct": 2.8,
+      "representative_chunks": [
+        {
+          "chunk_id": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India_chunk_222",
+          "paper": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India.md",
+          "section": "Document list used primary resources",
+          "excerpt": "- Russian Federation. (2021f, March 10). Verbal statement to the fifth meeting of the open-ended working group on developments in the field of information and telecommunications in the context of international security, third substantive session. [Video]. UN W..."
+        },
+        {
+          "chunk_id": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India_chunk_238",
+          "paper": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India.md",
+          "section": "Document list used primary resources",
+          "excerpt": "- Russian Federation. (2022o, March 2). Comments made by the head of the Russian delegation on item 4 of the agenda of the first substantive session of the UN Ad Hoc Committee to elaborate a comprehensive universal convention on combating the use of ICTs for c..."
+        },
+        {
+          "chunk_id": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India_chunk_239",
+          "paper": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India.md",
+          "section": "Document list used primary resources",
+          "excerpt": "- Russian Federation. (2022p, March). Item 6 of the agenda “Preliminary exchange of views on key elements of the draft convention”. UNODC. Retrieved on 23 February, 2023, from https://www.unodc.org/unodc/en/cybercrime/ad_hoc_ committee/ahc-first-session-statem..."
+        }
+      ]
+    }
+  ],
+  "paper_profiles": [
+    {
+      "paper": "9- Qualitative Content Analysis in Practice (2013, SAGE Publications).md",
+      "valid_chunks": 1094,
+      "dominant_topic": 0,
+      "dominant_share": 99.6,
+      "secondary_topic": 2,
+      "secondary_share": 0.4,
+      "cross_paper_edges": 2922,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 1090,
+        "Topic_2": 4
+      }
+    },
+    {
+      "paper": "Qualitative20Content20Analysis_1.md",
+      "valid_chunks": 45,
+      "dominant_topic": 0,
+      "dominant_share": 97.8,
+      "secondary_topic": 2,
+      "secondary_share": 2.2,
+      "cross_paper_edges": 1430,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 44,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "2021_Лукашин_On_world_development_indicators.md",
+      "valid_chunks": 312,
+      "dominant_topic": 2,
+      "dominant_share": 79.5,
+      "secondary_topic": 0,
+      "secondary_share": 13.5,
+      "cross_paper_edges": 1204,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 42,
+        "Topic_1": 2,
+        "Topic_2": 248,
+        "Topic_3": 2,
+        "Topic_4": 15,
+        "Topic_5": 3
+      }
+    },
+    {
+      "paper": "2026_Wang_Yongqi_The_War_of_Words_A_Discourse_Study.md",
+      "valid_chunks": 97,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 1149,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 97
+      }
+    },
+    {
+      "paper": "Narratives of Competition, Competition of Narratives United.md",
+      "valid_chunks": 142,
+      "dominant_topic": 0,
+      "dominant_share": 88.0,
+      "secondary_topic": 5,
+      "secondary_share": 9.2,
+      "cross_paper_edges": 1051,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 125,
+        "Topic_1": 2,
+        "Topic_2": 2,
+        "Topic_5": 13
+      }
+    },
+    {
+      "paper": "2025_Retzmann_Narratives_of_Competition,_Competit.md",
+      "valid_chunks": 141,
+      "dominant_topic": 0,
+      "dominant_share": 87.9,
+      "secondary_topic": 5,
+      "secondary_share": 9.2,
+      "cross_paper_edges": 1045,
+      "has_reading_card": true,
+      "topic_distribution": {
+        "Topic_0": 124,
+        "Topic_1": 2,
+        "Topic_2": 2,
+        "Topic_5": 13
+      }
+    },
+    {
+      "paper": "Strategic narratives and the multilateral governance of cyberspace  The cases of European Union  Russia  and India.md",
+      "valid_chunks": 208,
+      "dominant_topic": 5,
+      "dominant_share": 57.7,
+      "secondary_topic": 0,
+      "secondary_share": 38.0,
+      "cross_paper_edges": 1042,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 79,
+        "Topic_2": 9,
+        "Topic_5": 120
+      }
+    },
+    {
+      "paper": "AwarormerelyfrictionExaminingnewsreportsonthecurrentSinoUStradedisputeinTheNewYorkTimesandChinaDaily.md",
+      "valid_chunks": 81,
+      "dominant_topic": 0,
+      "dominant_share": 97.5,
+      "secondary_topic": 2,
+      "secondary_share": 2.5,
+      "cross_paper_edges": 866,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 79,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "2023_Krivokhizh_Strategic_Narratives_in_China’s_Bid.md",
+      "valid_chunks": 62,
+      "dominant_topic": 0,
+      "dominant_share": 88.7,
+      "secondary_topic": 2,
+      "secondary_share": 11.3,
+      "cross_paper_edges": 845,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 55,
+        "Topic_2": 7
+      }
+    },
+    {
+      "paper": "Strategic_Narratives_in_Global_Trade_Pol.md",
+      "valid_chunks": 168,
+      "dominant_topic": 0,
+      "dominant_share": 82.1,
+      "secondary_topic": 2,
+      "secondary_share": 15.5,
+      "cross_paper_edges": 844,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 138,
+        "Topic_1": 2,
+        "Topic_2": 26,
+        "Topic_4": 2
+      }
+    },
+    {
+      "paper": "2021_Yang_China’s_Strategic_Narratives_in_Glo.md",
+      "valid_chunks": 94,
+      "dominant_topic": 0,
+      "dominant_share": 87.2,
+      "secondary_topic": 5,
+      "secondary_share": 11.7,
+      "cross_paper_edges": 782,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 82,
+        "Topic_2": 1,
+        "Topic_5": 11
+      }
+    },
+    {
+      "paper": "China s Strategic Narratives in Global Governance Reform under Xi Jinping.md",
+      "valid_chunks": 94,
+      "dominant_topic": 0,
+      "dominant_share": 87.2,
+      "secondary_topic": 5,
+      "secondary_share": 11.7,
+      "cross_paper_edges": 780,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 82,
+        "Topic_2": 1,
+        "Topic_5": 11
+      }
+    },
+    {
+      "paper": "2025_Hu_Reframing_China_in_U.S._Trade_polic.md",
+      "valid_chunks": 100,
+      "dominant_topic": 0,
+      "dominant_share": 98.0,
+      "secondary_topic": 2,
+      "secondary_share": 2.0,
+      "cross_paper_edges": 767,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 98,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "zhang-zhang-2025-discursive-construction-of-sino-us-trade-dispute-a-corpus-assisted-discourse-analysis-of-news-coverage.md",
+      "valid_chunks": 100,
+      "dominant_topic": 0,
+      "dominant_share": 98.0,
+      "secondary_topic": 2,
+      "secondary_share": 2.0,
+      "cross_paper_edges": 751,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 98,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "2026_Eldin_A_rhetorical_study_of_the_trade_war.md",
+      "valid_chunks": 79,
+      "dominant_topic": 0,
+      "dominant_share": 89.9,
+      "secondary_topic": 2,
+      "secondary_share": 5.1,
+      "cross_paper_edges": 736,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 71,
+        "Topic_1": 2,
+        "Topic_2": 4,
+        "Topic_5": 2
+      }
+    },
+    {
+      "paper": "Negotiating national identities in conflict situations The discursive reproduction of the Sino-US trade war in China’s news reports.md",
+      "valid_chunks": 95,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 677,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 95
+      }
+    },
+    {
+      "paper": "Examining Strategic Narratives in Chinese Official.md",
+      "valid_chunks": 91,
+      "dominant_topic": 0,
+      "dominant_share": 98.9,
+      "secondary_topic": 2,
+      "secondary_share": 1.1,
+      "cross_paper_edges": 643,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 90,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "2025_EvaluatingtheAmerican-ChinesetradewaronChinesesocialmediadiscoursesofnationalismandrectifyingahumiliatingpast.md",
+      "valid_chunks": 81,
+      "dominant_topic": 0,
+      "dominant_share": 93.8,
+      "secondary_topic": 2,
+      "secondary_share": 6.2,
+      "cross_paper_edges": 638,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 76,
+        "Topic_2": 5
+      }
+    },
+    {
+      "paper": "Storytelling and grand strategy in public diplomacy A case study of the speeches of President Xi Jinping (2025), Public Relations Review.md",
+      "valid_chunks": 78,
+      "dominant_topic": 0,
+      "dominant_share": 96.2,
+      "secondary_topic": 2,
+      "secondary_share": 3.8,
+      "cross_paper_edges": 630,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 75,
+        "Topic_2": 3
+      }
+    },
+    {
+      "paper": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "valid_chunks": 91,
+      "dominant_topic": 0,
+      "dominant_share": 98.9,
+      "secondary_topic": 2,
+      "secondary_share": 1.1,
+      "cross_paper_edges": 629,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 90,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "zhang-shaw-2024-xi-biden-summit-coverage-chinese-media-frames-for-global-and-domestic-readers.md",
+      "valid_chunks": 74,
+      "dominant_topic": 0,
+      "dominant_share": 95.9,
+      "secondary_topic": 2,
+      "secondary_share": 1.4,
+      "cross_paper_edges": 623,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 71,
+        "Topic_2": 1,
+        "Topic_4": 1,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "Exploring China’s Digitalization of Public Diplomacy on.md",
+      "valid_chunks": 95,
+      "dominant_topic": 0,
+      "dominant_share": 95.8,
+      "secondary_topic": 2,
+      "secondary_share": 4.2,
+      "cross_paper_edges": 563,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 91,
+        "Topic_2": 4
+      }
+    },
+    {
+      "paper": "content-analysis-in-the-interactive-media-age.md",
+      "valid_chunks": 157,
+      "dominant_topic": 0,
+      "dominant_share": 98.7,
+      "secondary_topic": 2,
+      "secondary_share": 0.6,
+      "cross_paper_edges": 556,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 155,
+        "Topic_1": 1,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "FR-2025-04-07.md",
+      "valid_chunks": 1427,
+      "dominant_topic": 1,
+      "dominant_share": 56.3,
+      "secondary_topic": 3,
+      "secondary_share": 23.3,
+      "cross_paper_edges": 555,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 188,
+        "Topic_1": 803,
+        "Topic_2": 78,
+        "Topic_3": 332,
+        "Topic_4": 24,
+        "Topic_5": 2
+      }
+    },
+    {
+      "paper": "How US and Chinese Media Cover the US–China Trade Conflict.md",
+      "valid_chunks": 81,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 531,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 81
+      }
+    },
+    {
+      "paper": "Framing the world Strategic narratives of foreign states in China's mainstream media.md",
+      "valid_chunks": 61,
+      "dominant_topic": 0,
+      "dominant_share": 95.1,
+      "secondary_topic": 2,
+      "secondary_share": 4.9,
+      "cross_paper_edges": 530,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 58,
+        "Topic_2": 3
+      }
+    },
+    {
+      "paper": "gackowski-brylska-2020-machiavellian-russia-in-the-crimean-conflict-clarification-of-strategic-narratives-analysis.md",
+      "valid_chunks": 64,
+      "dominant_topic": 0,
+      "dominant_share": 79.7,
+      "secondary_topic": 2,
+      "secondary_share": 18.8,
+      "cross_paper_edges": 512,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 51,
+        "Topic_2": 12,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "Li, Zhu - 2019 - How does China appraise self and others A corpus-based analysis of Chinese political discourse.md",
+      "valid_chunks": 79,
+      "dominant_topic": 0,
+      "dominant_share": 98.7,
+      "secondary_topic": 2,
+      "secondary_share": 1.3,
+      "cross_paper_edges": 509,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 78,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "Narrative power  how storytelling shapes East Asian international politics.md",
+      "valid_chunks": 73,
+      "dominant_topic": 0,
+      "dominant_share": 98.6,
+      "secondary_topic": 2,
+      "secondary_share": 1.4,
+      "cross_paper_edges": 485,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 72,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "2021_Sadriu_Narratives_in_International_Studies.md",
+      "valid_chunks": 73,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 472,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 73
+      }
+    },
+    {
+      "paper": "Strategic_narrative_A_new_means_to_under.md",
+      "valid_chunks": 67,
+      "dominant_topic": 0,
+      "dominant_share": 91.0,
+      "secondary_topic": 2,
+      "secondary_share": 9.0,
+      "cross_paper_edges": 466,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 61,
+        "Topic_2": 6
+      }
+    },
+    {
+      "paper": "Masaaki - 2022 - China_s Efforts to Seize Control of Discourse Power in Cyberspace.md",
+      "valid_chunks": 60,
+      "dominant_topic": 0,
+      "dominant_share": 86.7,
+      "secondary_topic": 5,
+      "secondary_share": 11.7,
+      "cross_paper_edges": 453,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 52,
+        "Topic_2": 1,
+        "Topic_5": 7
+      }
+    },
+    {
+      "paper": "Defining Strategic Communication.md",
+      "valid_chunks": 117,
+      "dominant_topic": 0,
+      "dominant_share": 99.1,
+      "secondary_topic": 5,
+      "secondary_share": 0.9,
+      "cross_paper_edges": 452,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 116,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the.md",
+      "valid_chunks": 68,
+      "dominant_topic": 0,
+      "dominant_share": 97.1,
+      "secondary_topic": 2,
+      "secondary_share": 2.9,
+      "cross_paper_edges": 429,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 66,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "s41254-025-00426-0.md",
+      "valid_chunks": 51,
+      "dominant_topic": 0,
+      "dominant_share": 98.0,
+      "secondary_topic": 2,
+      "secondary_share": 2.0,
+      "cross_paper_edges": 416,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 50,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "Memes, narratives and the emergent US–China.md",
+      "valid_chunks": 83,
+      "dominant_topic": 0,
+      "dominant_share": 98.8,
+      "secondary_topic": 2,
+      "secondary_share": 1.2,
+      "cross_paper_edges": 414,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 82,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "2026_Miskimmon_Strategic_narrative_its_origins_an.md",
+      "valid_chunks": 51,
+      "dominant_topic": 0,
+      "dominant_share": 98.0,
+      "secondary_topic": 2,
+      "secondary_share": 2.0,
+      "cross_paper_edges": 413,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 50,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "A dynamic metaphor perspective on Trump and Xi’s trade.md",
+      "valid_chunks": 74,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 413,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 74
+      }
+    },
+    {
+      "paper": "2021_Velenturf_Principles_for_a_sustainable_circul.md",
+      "valid_chunks": 156,
+      "dominant_topic": 4,
+      "dominant_share": 96.8,
+      "secondary_topic": 2,
+      "secondary_share": 2.6,
+      "cross_paper_edges": 407,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 1,
+        "Topic_2": 4,
+        "Topic_4": 151
+      }
+    },
+    {
+      "paper": "Strategic narratives in public diplomacy scholarship practices.md",
+      "valid_chunks": 36,
+      "dominant_topic": 0,
+      "dominant_share": 97.2,
+      "secondary_topic": 2,
+      "secondary_share": 2.8,
+      "cross_paper_edges": 398,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 35,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "Entman-1993-Journal_of_Communication.md",
+      "valid_chunks": 33,
+      "dominant_topic": 0,
+      "dominant_share": 100.0,
+      "secondary_topic": 0,
+      "secondary_share": 0.0,
+      "cross_paper_edges": 371,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 33
+      }
+    },
+    {
+      "paper": "Communicating China to the World Confucius Institutes and China’s Strategic Narratives.md",
+      "valid_chunks": 59,
+      "dominant_topic": 0,
+      "dominant_share": 96.6,
+      "secondary_topic": 2,
+      "secondary_share": 3.4,
+      "cross_paper_edges": 315,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 57,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "Revisiting strategic narrative through the world expo.md",
+      "valid_chunks": 50,
+      "dominant_topic": 0,
+      "dominant_share": 98.0,
+      "secondary_topic": 2,
+      "secondary_share": 2.0,
+      "cross_paper_edges": 265,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 49,
+        "Topic_2": 1
+      }
+    },
+    {
+      "paper": "2020_Djalante_Review_and_analysis_of_current_resp.md",
+      "valid_chunks": 89,
+      "dominant_topic": 0,
+      "dominant_share": 70.8,
+      "secondary_topic": 2,
+      "secondary_share": 19.1,
+      "cross_paper_edges": 237,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 63,
+        "Topic_1": 2,
+        "Topic_2": 17,
+        "Topic_3": 1,
+        "Topic_4": 5,
+        "Topic_5": 1
+      }
+    },
+    {
+      "paper": "劉大華, 傅文成 - 2023 - 中共戰略文化的轉變？從外交部發言人的戰狼外交Twitter貼文角度檢驗.md",
+      "valid_chunks": 38,
+      "dominant_topic": 0,
+      "dominant_share": 94.7,
+      "secondary_topic": 2,
+      "secondary_share": 5.3,
+      "cross_paper_edges": 214,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 36,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "黃信豪 - 2023 - 民粹威權主義與習近平的民主話語：文字探勘方法的應用.md",
+      "valid_chunks": 34,
+      "dominant_topic": 0,
+      "dominant_share": 88.2,
+      "secondary_topic": 2,
+      "secondary_share": 11.8,
+      "cross_paper_edges": 193,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 30,
+        "Topic_2": 4
+      }
+    },
+    {
+      "paper": "USCODE-2024-title50-chap34.md",
+      "valid_chunks": 102,
+      "dominant_topic": 1,
+      "dominant_share": 57.8,
+      "secondary_topic": 0,
+      "secondary_share": 26.5,
+      "cross_paper_edges": 192,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 27,
+        "Topic_1": 59,
+        "Topic_2": 3,
+        "Topic_3": 11,
+        "Topic_5": 2
+      }
+    },
+    {
+      "paper": "Grimmer & Stewart（2013）-Text as Data The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts.md",
+      "valid_chunks": 23,
+      "dominant_topic": 0,
+      "dominant_share": 87.0,
+      "secondary_topic": 2,
+      "secondary_share": 13.0,
+      "cross_paper_edges": 191,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 20,
+        "Topic_2": 3
+      }
+    },
+    {
+      "paper": "Text as Data The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts.md",
+      "valid_chunks": 22,
+      "dominant_topic": 0,
+      "dominant_share": 90.9,
+      "secondary_topic": 2,
+      "secondary_share": 9.1,
+      "cross_paper_edges": 184,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 20,
+        "Topic_2": 2
+      }
+    },
+    {
+      "paper": "Term-weighting Approaches in Automatic Text Retrieval.md",
+      "valid_chunks": 44,
+      "dominant_topic": 0,
+      "dominant_share": 93.2,
+      "secondary_topic": 2,
+      "secondary_share": 6.8,
+      "cross_paper_edges": 140,
+      "has_reading_card": false,
+      "topic_distribution": {
+        "Topic_0": 41,
+        "Topic_2": 3
+      }
+    }
+  ],
+  "top_intra_topic_bridges": [
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_1",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Examining Strategic Narratives in Chinese Official Discourse under Xi Jinping",
+      "excerpt_a": "Abstract Research suggests that over the last two decades China has undergone dramatic changes in its communication climate. The former mono-glossic environment has made way for a plurality of voices, now debating (non-s...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_1",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Examining Strategic Narratives in Chinese Official Discourse under Xi Jinping",
+      "excerpt_b": "Abstract Research suggests that over the last two decades China has undergone dramatic changes in its communication climate. The former mono-glossic environment has made way for a plurality of voices, now debating (non-s..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_3",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "Since the start of the reform era in the late 1970s, China’s transformation has changed the world order on various levels. Not only has it influenced world economics, international relations, and the military prospects o...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_3",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "Since the start of the reform era in the late 1970s, China’s transformation has changed the world order on various levels. Not only has it influenced world economics, international relations, and the military prospects o..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_4",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "‘to strengthen our cultural soft power, we should disseminate the values of modern China […] More work should be done to refine and explain our ideas, and extend the platform for overseas publicity, so as to make our cul...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_4",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "‘to strengthen our cultural soft power, we should disseminate the values of modern China […] More work should be done to refine and explain our ideas, and extend the platform for overseas publicity, so as to make our cul..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_5",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "Much academic interest in soft power relates to topics of public diplomacy, but less attention has been given to ‘strategic narratives’, a concept more recently advanced in studies on international relations [1, 5, 50, 5...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_5",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "Much academic interest in soft power relates to topics of public diplomacy, but less attention has been given to ‘strategic narratives’, a concept more recently advanced in studies on international relations [1, 5, 50, 5..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_6",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "This study aims to investigate the ‘strategic narratives’ that are constructed in contemporary Chinese official discourse. This will allow us to explore how elite political actors in the Xi Jinping era strategically ‘sha...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_6",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "This study aims to investigate the ‘strategic narratives’ that are constructed in contemporary Chinese official discourse. This will allow us to explore how elite political actors in the Xi Jinping era strategically ‘sha..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_7",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "> 1 The different periods of PRC governance, each with their distinct Party ideology, are designated in terms of ‘generations of leadership’ or ‘leadership collectives’. The first generation of leaders, which founded the...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_7",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "> 1 The different periods of PRC governance, each with their distinct Party ideology, are designated in terms of ‘generations of leadership’ or ‘leadership collectives’. The first generation of leaders, which founded the..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_8",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "categorization through antagonistic portrayals of in/out-groups; 3) myth-making by fixing contingent processes into static accounts of China’s past, present and future. These discursive processes are the underlying mecha...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_8",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "categorization through antagonistic portrayals of in/out-groups; 3) myth-making by fixing contingent processes into static accounts of China’s past, present and future. These discursive processes are the underlying mecha..."
+    },
+    {
+      "sim": 1.0,
+      "topic_u": 0,
+      "topic_v": 0,
+      "chunk_a": "2018_Lams_Examining_Strategic_Narratives_in_C_chunk_9",
+      "paper_a": "2018_Lams_Examining_Strategic_Narratives_in_C.md",
+      "section_a": "Introduction",
+      "excerpt_a": "After an initial discussion of key features in contemporary Chinese official discourse, the article continues with a theoretical exploration of central notions, such as ideology, hegemony, propaganda, and ‘strategic narr...",
+      "chunk_b": "Examining Strategic Narratives in Chinese Official_chunk_9",
+      "paper_b": "Examining Strategic Narratives in Chinese Official.md",
+      "section_b": "Introduction",
+      "excerpt_b": "After an initial discussion of key features in contemporary Chinese official discourse, the article continues with a theoretical exploration of central notions, such as ideology, hegemony, propaganda, and ‘strategic narr..."
+    }
+  ],
+  "top_inter_topic_bridges": [
+    {
+      "sim": 0.9193,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the_chunk_74",
+      "paper_a": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the.md",
+      "section_a": "Funding",
+      "excerpt_a": "The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This work was supported by the Humanities and Social Sciences Youth Foundation, Ministry ...",
+      "chunk_b": "Negotiating national identities in conflict situations The discursive reproduction of the Sino-US trade war in China’s news reports_chunk_109",
+      "paper_b": "Negotiating national identities in conflict situations The discursive reproduction of the Sino-US trade war in China’s news reports.md",
+      "section_b": "**Funding**",
+      "excerpt_b": "The author(s) disclosed receipt of the following financial support for the research, authorship, and/ or publication of this article: This work was supported by National Social Science Fund of China (Grant Number 16BYY06..."
+    },
+    {
+      "sim": 0.909,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the_chunk_74",
+      "paper_a": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the.md",
+      "section_a": "Funding",
+      "excerpt_a": "The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This work was supported by the Humanities and Social Sciences Youth Foundation, Ministry ...",
+      "chunk_b": "zhang-zhang-2025-discursive-construction-of-sino-us-trade-dispute-a-corpus-assisted-discourse-analysis-of-news-coverage_chunk_107",
+      "paper_b": "zhang-zhang-2025-discursive-construction-of-sino-us-trade-dispute-a-corpus-assisted-discourse-analysis-of-news-coverage.md",
+      "section_b": "Funding",
+      "excerpt_b": "The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This research was funded by the Philosophical and Social Science Project of Hainan Provin..."
+    },
+    {
+      "sim": 0.8788,
+      "topic_u": 0,
+      "topic_v": 2,
+      "chunk_a": "A dynamic metaphor perspective on Trump and Xi’s trade_chunk_76",
+      "paper_a": "A dynamic metaphor perspective on Trump and Xi’s trade.md",
+      "section_a": "Acknowledgment/Funding",
+      "excerpt_a": "The first author would like to acknowledge the support of a research grant (number: 201907720033) from the China Scholarship Council and a scholarship (number: 20220611) awarded by Vrije Universiteit Amsterdam. This work...",
+      "chunk_b": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the_chunk_74",
+      "paper_b": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the.md",
+      "section_b": "Funding",
+      "excerpt_b": "The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This work was supported by the Humanities and Social Sciences Youth Foundation, Ministry ..."
+    },
+    {
+      "sim": 0.8494,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "Revisiting strategic narrative through the world expo_chunk_44",
+      "paper_a": "Revisiting strategic narrative through the world expo.md",
+      "section_a": "**Declarations**",
+      "excerpt_a": "adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes ...",
+      "chunk_b": "Strategic narratives in public diplomacy scholarship practices_chunk_32",
+      "paper_b": "Strategic narratives in public diplomacy scholarship practices.md",
+      "section_b": "**Declarations**",
+      "excerpt_b": "indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you..."
+    },
+    {
+      "sim": 0.8324,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "2026_Eldin_A_rhetorical_study_of_the_trade_war_chunk_6",
+      "paper_a": "2026_Eldin_A_rhetorical_study_of_the_trade_war.md",
+      "section_a": "**1. Introduction**",
+      "excerpt_a": "> this is an open Access article distributed under the terms of the Creative Commons Attribution License (http://creativecommons.org/licenses/by/4.0/), which permits unrestricted use, distribution, and reproduction in an...",
+      "chunk_b": "Framing the world Strategic narratives of foreign states in China's mainstream media_chunk_4",
+      "paper_b": "Framing the world Strategic narratives of foreign states in China's mainstream media.md",
+      "section_b": "**Abstract**",
+      "excerpt_b": "**Copyright:** © 2026 Chen et al. This is an open access article distributed under the terms of the <u>Creative Commons Attribution License,</u> which permits unrestricted use, distribution, and reproduction in any mediu..."
+    },
+    {
+      "sim": 0.8306,
+      "topic_u": 2,
+      "topic_v": 0,
+      "chunk_a": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the_chunk_74",
+      "paper_a": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the.md",
+      "section_a": "Funding",
+      "excerpt_a": "The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This work was supported by the Humanities and Social Sciences Youth Foundation, Ministry ...",
+      "chunk_b": "Strategic_Narratives_in_Global_Trade_Pol_chunk_4",
+      "paper_b": "Strategic_Narratives_in_Global_Trade_Pol.md",
+      "section_b": "**American Hegemony, Free Trade and the Hidden Hand of the State ***",
+      "excerpt_b": "_Acknowledgements:_ This research was supported by the US National Science Foundation (Grant No. 0927598), the Social Science and Humanities Research Council (Grant No. 75220060755), a Fulbright Fellowship, and the Econo..."
+    },
+    {
+      "sim": 0.8182,
+      "topic_u": 0,
+      "topic_v": 2,
+      "chunk_a": "Exploring China’s Digitalization of Public Diplomacy on_chunk_75",
+      "paper_a": "Exploring China’s Digitalization of Public Diplomacy on.md",
+      "section_a": "**References**",
+      "excerpt_a": "- Bjola, C., & Jiang, L. (2015). Social media and public diplomacy: A comparative analysis of the digital diplomatic strategies of the EU, U.S. and Japan in China. In C. Bjola & M. Holmes (Eds.), _Digital diplomacy: Theo...",
+      "chunk_b": "Storytelling and grand strategy in public diplomacy A case study of the speeches of President Xi Jinping (2025), Public Relations Review_chunk_90",
+      "paper_b": "Storytelling and grand strategy in public diplomacy A case study of the speeches of President Xi Jinping (2025), Public Relations Review.md",
+      "section_b": "**Data Availability**",
+      "excerpt_b": "- Huang, Z. A., & Arceneaux, P. (2024). Ethical Challenges in the Digitalization of Public Diplomacy. In C. Bjola, & I. Manor (Eds.), _The Oxford Handbook of Digital Diplomacy_ (pp. 232–249). https://doi.org/10.1093/oxfo..."
+    },
+    {
+      "sim": 0.8172,
+      "topic_u": 0,
+      "topic_v": 2,
+      "chunk_a": "AwarormerelyfrictionExaminingnewsreportsonthecurrentSinoUStradedisputeinTheNewYorkTimesandChinaDaily_chunk_79",
+      "paper_a": "AwarormerelyfrictionExaminingnewsreportsonthecurrentSinoUStradedisputeinTheNewYorkTimesandChinaDaily.md",
+      "section_a": "Funding",
+      "excerpt_a": "This work was supported by Shanghai Social Science Planning Project (General Project): [Grant Number 2020BYY003]; Major Project of National Social Science Fund of China: [Grant Number 17ZDA318]....",
+      "chunk_b": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the_chunk_74",
+      "paper_b": "feng-et-al-2024-persuasion-strategies-of-the-major-powers-on-social-media-an-analysis-of-the-metadiscourse-from-the.md",
+      "section_b": "Funding",
+      "excerpt_b": "The authors disclosed receipt of the following financial support for the research, authorship, and/or publication of this article: This work was supported by the Humanities and Social Sciences Youth Foundation, Ministry ..."
+    }
+  ],
+  "topic_connectivity_and_holes": [
+    {
+      "topic_a": 1,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 0,
+      "centroid_cosine": 0.7799,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 3,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 0,
+      "centroid_cosine": 0.8059,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 3,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 0,
+      "centroid_cosine": 0.7769,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 2,
+      "topic_b": 3,
+      "cross_paper_bridge_edges": 1,
+      "centroid_cosine": 0.8423,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 3,
+      "cross_paper_bridge_edges": 3,
+      "centroid_cosine": 0.8057,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 4,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 7,
+      "centroid_cosine": 0.7604,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 3,
+      "cross_paper_bridge_edges": 13,
+      "centroid_cosine": 0.9332,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 18,
+      "centroid_cosine": 0.8386,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 1,
+      "topic_b": 2,
+      "cross_paper_bridge_edges": 23,
+      "centroid_cosine": 0.8755,
+      "is_structural_hole": true
+    },
+    {
+      "topic_a": 2,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 129,
+      "centroid_cosine": 0.8641,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 1,
+      "cross_paper_bridge_edges": 137,
+      "centroid_cosine": 0.8436,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 2,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 179,
+      "centroid_cosine": 0.8831,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 4,
+      "cross_paper_bridge_edges": 184,
+      "centroid_cosine": 0.8597,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 5,
+      "cross_paper_bridge_edges": 286,
+      "centroid_cosine": 0.8522,
+      "is_structural_hole": false
+    },
+    {
+      "topic_a": 0,
+      "topic_b": 2,
+      "cross_paper_bridge_edges": 695,
+      "centroid_cosine": 0.9252,
+      "is_structural_hole": false
+    }
+  ]
+}
